@@ -1,0 +1,5 @@
+# Install the CUDA torch and torchvision pair separately with setup-gpu.ps1.
+numpy==2.2.6
+scikit-learn==1.7.2
+matplotlib==3.10.8
+Pillow==12.1.1

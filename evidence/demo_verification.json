@@ -1,0 +1,17 @@
+{
+  "samples": 10,
+  "predicted_digits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "max_logit_difference": 2.86102294921875e-06,
+  "max_probability_difference": 1.5926804733390476e-07
+}

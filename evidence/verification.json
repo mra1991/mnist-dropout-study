@@ -1,0 +1,412 @@
+{
+  "training": {
+    "optimizer_step": {
+      "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "loss": 2.301543951034546,
+      "gradient_norm": 0.5227909684181213,
+      "changed_weights": 170912,
+      "torch": "2.5.1+cu124",
+      "cuda": "12.4"
+    },
+    "dropout": [
+      {
+        "drop_percent": 0,
+        "custom": {
+          "drop_frequency": 0.0,
+          "output_mean": 2.0
+        },
+        "torch": {
+          "drop_frequency": 0.0,
+          "output_mean": 2.0
+        }
+      },
+      {
+        "drop_percent": 10,
+        "custom": {
+          "drop_frequency": 0.10100001096725464,
+          "output_mean": 1.9977778196334839
+        },
+        "torch": {
+          "drop_frequency": 0.10109502077102661,
+          "output_mean": 1.997566819190979
+        }
+      },
+      {
+        "drop_percent": 20,
+        "custom": {
+          "drop_frequency": 0.20165002346038818,
+          "output_mean": 1.9958750009536743
+        },
+        "torch": {
+          "drop_frequency": 0.20164000988006592,
+          "output_mean": 1.9958999156951904
+        }
+      },
+      {
+        "drop_percent": 35,
+        "custom": {
+          "drop_frequency": 0.3520900011062622,
+          "output_mean": 1.9935691356658936
+        },
+        "torch": {
+          "drop_frequency": 0.35295504331588745,
+          "output_mean": 1.9909075498580933
+        }
+      },
+      {
+        "drop_percent": 50,
+        "custom": {
+          "drop_frequency": 0.5022200047969818,
+          "output_mean": 1.9911199808120728
+        },
+        "torch": {
+          "drop_frequency": 0.5025300085544586,
+          "output_mean": 1.9898799657821655
+        }
+      },
+      {
+        "drop_percent": 65,
+        "custom": {
+          "drop_frequency": 0.6520349979400635,
+          "output_mean": 1.9883713722229004
+        },
+        "torch": {
+          "drop_frequency": 0.6523350179195404,
+          "output_mean": 1.9866571426391602
+        }
+      }
+    ]
+  },
+  "reload": [
+    {
+      "checkpoint": "original_drop00_seed11_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop00_seed11_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop00_seed22_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop00_seed22_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop00_seed33_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop00_seed33_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop00_seed11_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop00_seed11_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop00_seed22_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop00_seed22_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop00_seed33_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop00_seed33_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop20_seed11_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop20_seed11_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop20_seed22_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop20_seed22_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop20_seed33_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop20_seed33_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop20_seed11_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop20_seed11_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop20_seed22_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop20_seed22_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop20_seed33_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop20_seed33_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop50_seed11_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop50_seed11_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop50_seed22_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop50_seed22_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop50_seed33_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "original_drop50_seed33_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop50_seed11_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop50_seed11_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop50_seed22_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop50_seed22_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop50_seed33_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop50_seed33_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop00_seed11_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop00_seed11_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop00_seed22_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop00_seed22_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop00_seed33_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop00_seed33_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop20_seed11_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop20_seed11_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop20_seed22_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop20_seed22_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop20_seed33_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "cnn_drop20_seed33_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop10_seed11_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop10_seed11_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop10_seed22_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop10_seed22_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop10_seed33_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop10_seed33_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop35_seed11_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop35_seed11_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop35_seed22_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop35_seed22_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop35_seed33_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop35_seed33_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop65_seed11_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop65_seed11_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop65_seed22_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop65_seed22_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop65_seed33_h12",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    },
+    {
+      "checkpoint": "wide_drop65_seed33_h40",
+      "reloaded_inputs": 64,
+      "max_logit_difference": 0.0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Local Python environments, datasets, training state, and generated caches
+.venv/
+data/
+gpu-results*/
+reproduction/
+reproduction-evidence/
+output/
+build/
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.zip
+*.npz
+*.pt
+!/models/demo_weights.pt

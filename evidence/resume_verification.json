@@ -1,0 +1,8 @@
+{
+  "run": "wide_drop50_seed11",
+  "resumed_from_epoch": 39,
+  "replayed_epoch": 40,
+  "exact_metrics": true,
+  "exact_minibatch_order": true,
+  "exact_weights": true
+}

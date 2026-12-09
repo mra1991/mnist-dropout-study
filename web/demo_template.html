@@ -1,0 +1,90 @@
+<!doctype html>
+<!-- Offline recognizer and study dashboard with model and evidence supplied by export_demo.py. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Draw a digit and explore matched-seed MNIST dropout results across three architectures.">
+  <title>MNIST Dropout Study</title>
+  <style>__STYLES__</style>
+</head>
+<body>
+<main>
+  <header>
+    <nav class="jump" aria-label="Study navigation">
+      <a href="#experiment">Experiment results</a>
+      <a href="paper.pdf">Project paper</a>
+    </nav>
+    <h1>Handwritten digit recognition</h1>
+    <p id="model-label"></p>
+  </header>
+  <section class="workspace" aria-label="Digit recognizer">
+    <div class="panel input-panel">
+      <h2>Input digit</h2>
+      <canvas id="drawing" width="224" height="224" aria-label="Draw a digit here. Samples and image upload are also available."></canvas>
+      <div class="controls">
+        <label for="samples">MNIST sample</label>
+        <select id="samples" aria-label="Choose an MNIST sample"></select>
+        <button id="clear" type="button">Clear</button>
+        <label class="upload">Upload image<input type="file" id="file" accept="image/png,image/jpeg"></label>
+      </div>
+      <p id="status" role="status">Draw a digit, choose a sample, or upload a PNG or JPEG.</p>
+    </div>
+    <div class="panel prediction-panel">
+      <div class="prediction">
+        <div><h2>Predicted digit</h2><output id="digit" aria-live="polite">–</output></div>
+        <figure><canvas id="preview" width="28" height="28" aria-label="Processed 28 by 28 input"></canvas>
+          <figcaption>28 × 28 input</figcaption></figure>
+      </div>
+      <h2>Class probabilities</h2>
+      <div id="bars"></div>
+    </div>
+  </section>
+  <section id="experiment" aria-labelledby="experiment-title">
+    <header class="results-header">
+      <h2 id="experiment-title">Experiment results</h2><p id="coverage"></p>
+    </header>
+    <div class="panel results-panel">
+      <h3>Configuration comparison</h3>
+      <p>Official test accuracy is the mean ± sample SD across seeds. Time is the mean full training time per run.</p>
+      <div class="table-scroll" tabindex="0">
+        <table id="comparison">
+          <thead><tr><th scope="col">Architecture</th><th scope="col">Dropout</th><th scope="col">Seeds</th>
+            <th scope="col">Through 12</th><th scope="col">Through 40</th><th scope="col">40 − 12</th>
+            <th scope="col">Training time</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="panel results-panel explorer">
+      <div class="explorer-header"><h3>Inspect learning curves</h3>
+        <div class="controls">
+          <label>Architecture <select id="architecture"></select></label>
+          <label>Dropout <select id="dropout"></select></label>
+          <label>Metric <select id="metric">
+            <option value="validation_loss">Validation loss</option>
+            <option value="validation_accuracy">Validation accuracy</option>
+            <option value="train_loss">Training loss</option>
+            <option value="train_accuracy">Training accuracy</option>
+          </select></label>
+        </div>
+      </div>
+      <p id="architecture-shape"></p>
+      <p id="curve-note">Dots show selected checkpoints. The dashed guide marks epoch 12.</p>
+      <canvas id="curves" width="1000" height="290" role="img" aria-label="Learning curves"></canvas>
+      <div class="table-scroll" tabindex="0">
+        <table id="individual">
+          <thead><tr><th scope="col">Seed</th><th scope="col">12 window epoch</th><th scope="col">12 test acc.</th>
+            <th scope="col">40 window epoch</th><th scope="col">40 test acc.</th><th scope="col">Time</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<script id="model-data" type="application/json">__MODEL_JSON__</script>
+<script id="study-data" type="application/json">__RESULTS_JSON__</script>
+<script>__INFERENCE_JS__</script>
+<script>__DEMO_JS__</script>
+</body>
+</html>
